@@ -10,4 +10,4 @@
 # Advanced Usage
 ### [Limitations](https://github.com/sylvrs/libMarshal/wiki/Limitations)
 
-### [Custom Parsing)(https://github.com/sylvrs/libMarshal/wiki/Custom-Parsing)
+### [Custom Parsing](https://github.com/sylvrs/libMarshal/wiki/Custom-Parsing)
