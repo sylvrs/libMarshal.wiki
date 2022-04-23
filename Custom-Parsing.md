@@ -97,6 +97,7 @@ class PlayerData {
 
 ## Roadmap
 As PHP 8.1 support gains traction, support for anonymous parsing will be added. As a concept, this would transform the above example into something like:
+```php
 class PlayerData {
 	use MarshalTrait;
 
@@ -111,3 +112,4 @@ class PlayerData {
         protected array $items = [],
 	) {}
 }
+```
