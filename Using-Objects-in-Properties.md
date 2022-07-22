@@ -24,4 +24,4 @@ class Options {
 	public Range $range;
 }
 ```
-The second way can be found below in the `Parser` section.
+The second way can be found in the [Custom Parsing](https://github.com/sylvrs/libMarshal/wiki/Custom-Parsing) section.
