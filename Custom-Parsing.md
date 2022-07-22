@@ -56,7 +56,7 @@ By default, whatever data was stored when unmarshalling will not be transformed.
 - Transform the data after it is constructed (likely complicated and/or difficult)
 
 ```php
-/** @implements ElementParser<Item> */
+/** @extends ElementParser<Item> */
 class ItemParser extends ElementParser {
 
 	/**
