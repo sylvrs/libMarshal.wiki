@@ -106,10 +106,10 @@ class PlayerData {
 	 * @param Item[] $items
 	 */
 	public function __construct(
-		#[Field]
-        protected string $username,
-        #[Field(parser: new ElementParser(fn(mixed $value) => Item::jsonDeserialize($value), fn(mixed $value) => $value->jsonSerialize()))]
-        protected array $items = [],
+	    #[Field]
+            protected string $username,
+            #[Field(parser: new ElementParser(fn(mixed $value) => Item::jsonDeserialize($value), fn(mixed $value) => $value->jsonSerialize()))]
+            protected array $items = [],
 	) {}
 }
 ```
